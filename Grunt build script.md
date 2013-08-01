@@ -12,3 +12,5 @@ Assuming you already have [Node.js](http://nodejs.org/download/) and the [Grunt 
 Running the build task will create a new __build/__ directory and output a copy of your __index.html__ file with the build comment-surrounded stylesheet `<link>` tags replaced with inline `<style>` tags, filled with the minified contents of your external stylesheets.
 
 Of course, you do not *have* to use the build script. You can simply write your styles inline or copy over the contents of the __main.css__ file when you're done.
+
+[[&larr; Back to the index|Home]]
