@@ -6,7 +6,7 @@ I've provided *some* default styling in __main.css__ in the __css/__ folder. Thi
     * For IE8- alternative, use `&ldquo;` and `&rdquo;` either side of `{Quote}` in the HTML and remove the CSS
 - Disallow horizontal textarea resizing
 
-To allow custom CSS through the Advanced section of the customization screen, you need to place a `{CustomCSS}` block variable at the end of your CSS. I have included this as an example.
+To allow custom CSS through the Advanced section of the customization screen, a `{CustomCSS}` block variable needs to be present. I've included this in a separate `<style>` tag in the HTML so as not to interfere with the build process.
 
 You may wish to provide your CSS as an external file using [Tumblr's static file upload](http://www.tumblr.com/themes/upload_static_file), which is fine, but you should know that variables contained in external stylesheets __cannot__ be read by the theming engine. To get around this, you can provide the customizable CSS in a `<style>` tag, then include the rest in another file, but I usually go for the 'all or nothing' approach.
 
@@ -18,7 +18,5 @@ You may wish to provide your CSS as an external file using [Tumblr's static file
     }
 
 Yes, it's dumb, but it works!
-
-As for the `{CustomCSS}` variable, you'll simply have to declare it at the end of your compiled CSS or the botttom of the generated `<style>` tag after you build.
 
 [[&larr; Back to the index|Home]]
