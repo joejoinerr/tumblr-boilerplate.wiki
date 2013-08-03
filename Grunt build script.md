@@ -5,9 +5,9 @@ The script makes use of some handy Grunt plugins so requires some initial setup.
 ## Usage
 Assuming you already have [Node.js](http://nodejs.org/download/) and the [Grunt CLI](https://github.com/gruntjs/grunt-cli#readme) installed:
 
-1. Open a terminal window and enter your project. - $ cd /path/to/project
-2. Install the required dependencies with the Node package manager. This will create a directory called __node\_modules__ in the root of your project and install Grunt and its plugins. - $ npm install
-3. Run the build script. - $ grunt
+1. Open a terminal window and enter your project. - `$ cd /path/to/project`
+2. Install the required dependencies with the Node package manager if you haven't already. This will create a directory called __node\_modules__ in the root of your project and install Grunt and its plugins. - `$ npm install`
+3. Run the build script. - `$ grunt`
 
 Running the build task will create a new __build/__ directory and output a copy of your __index.html__ file with the build comment-surrounded stylesheet `<link>` tags replaced with inline `<style>` tags, filled with the minified contents of your external stylesheets.
 
