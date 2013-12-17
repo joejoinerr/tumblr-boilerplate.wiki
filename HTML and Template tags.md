@@ -38,9 +38,7 @@ Inside is the main link to your blog's front page, plus a `<nav>` container for 
 
 
 ## Posts Loop
-Inside the [`<main>` element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main) (new in HTML5), you'll find the posts loop, wrapped in a reverse ordered list. Why reversed? Well, post #1 isn't the post you published most recently, it's the one you published first, so it only makes sense. It's likely that you'll hide the numbering with CSS, but of course the attribute will still be machine-readable.
-
-Each post type is then queried and contained in a single `<li>`. Inside the list items are `<article>`s with an object class followed by a post type object modifier class (the correct modifier is added by querying using Tumblr `{block}`s) in true [BEM](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/) style.
+Inside the [`<main>` element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main) (new in HTML5), you'll find the posts loop. These are simple `<article>`s with an object class followed by a post type object modifier class (the correct modifier is added by querying using Tumblr `{block}`s) in [BEM](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/) style.
 
 The other common feature covering all post types is the metadata-containing post footer. Tumblr Boilerplate only displays the date as a permalink, but you can also choose to display like/reblog buttons, post tags and more. Check out the [official theme docs](http://www.tumblr.com/docs/en/custom_themes) for more info.
 
