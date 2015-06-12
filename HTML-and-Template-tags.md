@@ -28,7 +28,6 @@ The build comment wrapping the link to the main stylesheet is a reference for th
 Tumblr Boilerplate comes bundled with some external libraries served with [cdnjs](http://cdnjs.com), the free content delivery network for code libraries. 
 
 - [Normalize.css](http://necolas.github.com/normalize.css/) fixes cross-browser default styling inconsistencies.
-- [html5shiv](https://code.google.com/p/html5shiv/) uses Javascript to allow older versions of Internet Explorer to recognise and style the newer HTML5 elements like `<header>` and `<section>`. This is wrapped in a conditional comment to load in only IE8-.
 
 
 ## Header
