@@ -2,8 +2,7 @@ I've provided *some* default styling in __main.css__ in the __css/__ folder. Thi
 
 - `<body>` has its line height expanded and color set to the `{color:Body Text}` variable from the HTML file
 - All inline media types align vertically central with text
-- Wrap `<blockquote>` content in curly quotes (IE8+).
-    * For IE8- alternative, use `&ldquo;` and `&rdquo;` either side of `{Quote}` in the HTML and remove the CSS
+- Wrap `<blockquote>` content in curly quotes.
 - Disallow horizontal textarea resizing
 
 To allow custom CSS through the Advanced section of the customization screen, a `{CustomCSS}` block variable needs to be present. I've included this in a separate `<style>` tag in the HTML so as not to interfere with the build process.
