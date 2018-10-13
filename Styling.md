@@ -13,7 +13,7 @@ You may wish to provide your CSS as an external file using [Tumblr's static file
 [Sass](http://sass-lang.com) is great. However, Sass doesn't like the use of the Tumblr variables as property values, as it treats them like [nested properties](http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#nested_properties). The only workaround I have found for this so far is to wrap the variable in quotes, then use the built-in `unquote()` function to output the literal string:
 
     body {
-        color: unquote('{color:Body Text}');
+      color: unquote('{color:Body Text}');
     }
 
 Yes, it's dumb, but it works!
